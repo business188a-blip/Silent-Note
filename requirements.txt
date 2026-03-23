@@ -1,0 +1,32 @@
+# SilentNote – Offline Minutes Generator
+# Python 3.10 only
+#
+# !! INSTALL ORDER MATTERS !!
+#
+# Step 1 - Download torch wheel manually from browser:
+#   https://download.pytorch.org/whl/cpu/torch-2.2.2%2Bcpu-cp310-cp310-win_amd64.whl
+#   Save it to your project folder, then run:
+#   pip install torch-2.2.2+cpu-cp310-cp310-win_amd64.whl
+#
+# Step 2 - Install everything else:
+#   pip install -r requirements.txt
+#
+# Step 3 - Download spaCy model:
+#   python -m spacy download en_core_web_sm
+#
+# Step 4 - Pre-download Whisper model:
+#   python -c "import whisper; whisper.load_model('base')"
+
+PyQt6==6.7.1
+openai-whisper==20240930
+spacy==3.7.6
+nltk==3.8.1
+PyAudio==0.2.14
+numpy==1.26.4
+opencv-python==4.9.0.80
+Pillow==10.4.0
+reportlab==4.2.2
+python-docx==1.1.2
+tqdm==4.66.4
+regex==2024.5.15
+requests==2.32.3
